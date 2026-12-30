@@ -1,0 +1,1 @@
+# Disaster-Management-and-Emergency-Alert-System-Mini-Project
